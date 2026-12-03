@@ -1,0 +1,115 @@
+{
+  "repo": "Awesome-AI-Impact-on-Science",
+  "title": "Awesome AI Impact on Science",
+  "tagline_en": "A curated collection of research on how AI changes scientific work, knowledge production and research institutions.",
+  "tagline_zh": "汇集 AI 如何改变科研活动、知识生产与科学制度的研究。",
+  "intro_en": [
+    "AI is becoming part of everyday research, from searching the literature and writing papers to choosing problems and running experiments. Its effects extend to how researchers work together, which questions they pursue and who has access to the resources of science.",
+    "This repository brings together research on AI adoption, scientific productivity, knowledge exploration, inequality, publishing and research integrity, alongside data and tools for studying these changes."
+  ],
+  "intro_zh": [
+    "AI 正逐步进入文献检索、论文写作、选题和实验等科研环节，也在影响研究者如何分工协作、探索哪些问题，以及谁能获得科研资源。",
+    "本仓库收录有关 AI 如何改变科学的文献和资源，涵盖技术采用、科研生产力、知识探索、科研不平等、学术出版与科研诚信。"
+  ],
+  "related": [
+    {
+      "title": "Awesome AI Metascience",
+      "url": "https://github.com/jennygogogo/Awesome-AI-Metascience",
+      "description_en": "Papers, methods and resources across AI and metascience.",
+      "description_zh": "AI × 科学学领域的文献、方法与资源。"
+    },
+    {
+      "title": "Awesome AI for Scientific Evaluation",
+      "url": "https://github.com/jennygogogo/Awesome-AI-for-Scientific-Evaluation",
+      "description_en": "AI for understanding, measuring and evaluating scientific contributions.",
+      "description_zh": "AI 对科学贡献的理解、测量与评价。"
+    }
+  ],
+  "sections": [
+    {
+      "key": "adoption",
+      "en": "AI adoption and research practice",
+      "zh": "AI 采用与科研实践",
+      "intro_en": "Who uses AI, for which research tasks, and how its use varies across fields and stages of research.",
+      "intro_zh": "研究者在什么环节使用 AI，以及不同学科和科研阶段的采用差异。"
+    },
+    {
+      "key": "productivity",
+      "en": "Productivity, collaboration and organization",
+      "zh": "科研生产力、协作与组织",
+      "intro_en": "Changes in research output, efficiency, teamwork and the division of scientific work.",
+      "intro_zh": "AI 与科研产出、工作效率、团队协作和科研分工之间的关系。"
+    },
+    {
+      "key": "knowledge",
+      "en": "Knowledge exploration and scientific diversity",
+      "zh": "知识探索与科学多样性",
+      "intro_en": "How AI shapes research ideas, topic choice, knowledge combinations and the range of questions explored.",
+      "intro_zh": "AI 如何影响研究构思、选题方向、知识组合与科学探索的多样性。"
+    },
+    {
+      "key": "inequality",
+      "en": "Access, inequality and language",
+      "zh": "资源获取、不平等与语言差异",
+      "intro_en": "Differences in access, adoption and outcomes across countries, languages, genders and career stages.",
+      "intro_zh": "不同国家、语言、性别和职业阶段的研究者在资源、采用与收益上的差异。"
+    },
+    {
+      "key": "publishing",
+      "en": "Publishing, peer review and incentives",
+      "zh": "学术出版、同行评审与激励",
+      "intro_en": "AI in scholarly communication, feedback, peer-review workflows and the incentives surrounding publication.",
+      "intro_zh": "AI 对学术传播、科研反馈、同行评审流程与发表激励的影响。"
+    },
+    {
+      "key": "integrity",
+      "en": "Research integrity and the scholarly record",
+      "zh": "科研诚信与学术记录",
+      "intro_en": "Fabricated references, unreliable publications and the consequences of detecting AI-assisted writing.",
+      "intro_zh": "虚构引用、不可靠文献，以及识别 AI 辅助写作所带来的问题。"
+    },
+    {
+      "key": "foundations",
+      "en": "Concepts and research methods",
+      "zh": "概念框架与研究方法",
+      "intro_en": "Overviews of AI and science, together with metascientific frameworks for studying changes in research.",
+      "intro_zh": "关于 AI 与科学的整体讨论，以及研究科研变化所需的科学学框架与方法。"
+    }
+  ],
+  "reading_guide": [
+    {
+      "title": "Artificial intelligence in science: An emerging general method of invention",
+      "en": "AI as a method of invention",
+      "zh": "理解 AI 作为发明方法的作用"
+    },
+    {
+      "title": "Quantifying the use and potential benefits of artificial intelligence in scientific research",
+      "en": "Measuring AI use in research",
+      "zh": "测量 AI 在科研中的使用"
+    },
+    {
+      "title": "Artificial intelligence tools expand scientists’ impact but contract science’s focus",
+      "en": "Individual gains and collective change",
+      "zh": "理解个人收益与科学整体的变化"
+    },
+    {
+      "title": "Human-AI Collaboration in Science at Scale: A Global Large-scale Randomized Field Experiment",
+      "en": "Studying AI feedback in the field",
+      "zh": "观察 AI 反馈如何改变科研行为"
+    },
+    {
+      "title": "Artificial intelligence and illusions of understanding in scientific research",
+      "en": "Knowledge and understanding",
+      "zh": "思考知识生产与科学理解"
+    },
+    {
+      "title": "Data, measurement and empirical methods in the science of science",
+      "en": "Designing a metascience study",
+      "zh": "了解科学学的数据与研究设计"
+    }
+  ],
+  "resources_intro_en": "Data, tools and research code for studying AI use, scientific output, collaboration and scholarly communication.",
+  "resources_intro_zh": "用于研究 AI 采用、科研产出、合作关系和学术传播的数据、工具与研究代码。",
+  "scope_en": "The collection covers empirical studies, theoretical work and reports on AI’s effects on scientific practice, knowledge production and research institutions, with selected background on research automation and metascience. Published versions are preferred when available.",
+  "scope_zh": "收录有关 AI 对科研活动、知识生产与科学制度影响的实证研究、理论工作和报告，并选列科研自动化与科学学的相关基础文献。同一研究优先链接正式发表版本。"
+}

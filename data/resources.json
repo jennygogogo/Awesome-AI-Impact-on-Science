@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-03",
+  "resources": [
+    {
+      "name": "OpenAlex",
+      "group": "data",
+      "url": "https://openalex.org/",
+      "docs_url": "https://help.openalex.org/",
+      "description_en": "An open scholarly graph for tracking publications, researchers, institutions and research topics.",
+      "description_zh": "开放学术图谱，用于追踪论文、研究者、机构和研究主题。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://help.openalex.org/",
+        "https://arxiv.org/abs/2205.01833"
+      ]
+    },
+    {
+      "name": "Semantic Scholar / S2ORC",
+      "group": "data",
+      "url": "https://github.com/allenai/s2orc",
+      "docs_url": "https://api.semanticscholar.org/api-docs/datasets",
+      "description_en": "Scholarly metadata, citation links and structured full text for studying changes in scientific writing and knowledge use.",
+      "description_zh": "提供学术元数据、引文联系和结构化全文，支持研究科学写作与知识使用的变化。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://aclanthology.org/2020.acl-main.447/",
+        "https://api.semanticscholar.org/api-docs/datasets",
+        "https://github.com/allenai/s2orc"
+      ]
+    },
+    {
+      "name": "SciSciNet",
+      "group": "data",
+      "url": "https://doi.org/10.6084/m9.figshare.c.6076908.v1",
+      "docs_url": "https://www.nature.com/articles/s41597-023-02198-9",
+      "description_en": "Publication, funding and downstream-use records with documented measures of scientific activity.",
+      "description_zh": "连接论文、科研资助和后续应用，并提供科研活动的计量指标。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://doi.org/10.6084/m9.figshare.c.6076908.v1",
+        "https://github.com/EZlzh/SciSciNet"
+      ]
+    },
+    {
+      "name": "Crossref",
+      "group": "data",
+      "url": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/",
+      "docs_url": null,
+      "description_en": "Checking DOI metadata, publication dates, references and post-publication updates.",
+      "description_zh": "核对 DOI 元数据、发表日期、参考文献和发表后更新。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://www.crossref.org/documentation/retrieve-metadata/rest-api/"
+      ]
+    },
+    {
+      "name": "OpenCitations",
+      "group": "data",
+      "url": "https://opencitations.net/",
+      "docs_url": null,
+      "description_en": "Building and analysing citation networks from openly available citation metadata.",
+      "description_zh": "利用开放引文元数据构建和分析引文网络。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://opencitations.net/"
+      ]
+    },
+    {
+      "name": "OpenReview",
+      "group": "data",
+      "url": "https://openreview.net/",
+      "docs_url": "https://docs.openreview.net/",
+      "description_en": "Public submissions, reviews and discussions for studying changes in peer-review practice.",
+      "description_zh": "公开投稿、评审与讨论记录，用于研究同行评审实践的变化。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://openreview.net/",
+        "https://docs.openreview.net/"
+      ]
+    },
+    {
+      "name": "Retraction Watch Database",
+      "group": "data",
+      "url": "https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/",
+      "docs_url": null,
+      "description_en": "Retractions, corrections and expressions of concern for studying changes to the scholarly record.",
+      "description_zh": "提供撤稿、更正与关注声明记录，用于研究学术记录的变化。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/"
+      ],
+      "verification_note": "Crossref documentation checked: public CSV and REST API are available. Retraction coverage is more comprehensive than correction or expression-of-concern coverage; this is not a dataset of confirmed AI-caused misconduct."
+    },
+    {
+      "name": "LLM use in scientific papers",
+      "group": "tools",
+      "url": "https://github.com/Weixin-Liang/Mapping-the-Increasing-Use-of-LLMs-in-Scientific-Papers",
+      "docs_url": "https://www.nature.com/articles/s41562-025-02273-8",
+      "description_en": "Data and code for estimating LLM-assisted writing at the corpus level.",
+      "description_zh": "用于估计语料中 LLM 辅助写作比例的数据与代码。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://github.com/Weixin-Liang/Mapping-the-Increasing-Use-of-LLMs-in-Scientific-Papers",
+        "https://www.nature.com/articles/s41562-025-02273-8"
+      ],
+      "verification_note": "Official repository verified; method estimates population-level shares and is not an individual-paper misconduct detector."
+    },
+    {
+      "name": "AI in science: When and where it makes a difference",
+      "group": "tools",
+      "url": "https://github.com/merlino-sb/AI_in_science_ResPol",
+      "docs_url": "https://doi.org/10.1016/j.respol.2026.105478",
+      "description_en": "Data and analysis code on AI adoption, scientific novelty and citation impact across fields.",
+      "description_zh": "提供分析不同学科 AI 采用、新颖性和引文影响的数据与代码。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://github.com/merlino-sb/AI_in_science_ResPol",
+        "https://doi.org/10.1016/j.respol.2026.105478"
+      ],
+      "verification_note": "Official project documentation and linked paper checked; data and code were not downloaded or executed."
+    },
+    {
+      "name": "SciSciGPT",
+      "group": "tools",
+      "url": "https://github.com/Northwestern-CSSI/SciSciGPT",
+      "docs_url": "https://www.nature.com/articles/s43588-025-00906-6",
+      "description_en": "An open assistant for literature, data and analysis workflows in science-of-science research.",
+      "description_zh": "面向科学学文献、数据和分析工作流的开放助手。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://github.com/Northwestern-CSSI/SciSciGPT"
+      ]
+    },
+    {
+      "name": "AI Games",
+      "group": "tools",
+      "url": "https://github.com/I4Replication/AI-Games",
+      "docs_url": "https://doi.org/10.1073/pnas.2524747123",
+      "description_en": "Data, study materials and code comparing AI-led, AI-assisted and human-only research reproducibility assessments.",
+      "description_zh": "提供比较 AI 主导、AI 辅助与纯人工科研复现核查的数据、研究材料和代码。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://github.com/I4Replication/AI-Games",
+        "https://osf.io/sz2g8/",
+        "https://doi.org/10.1073/pnas.2524747123"
+      ],
+      "verification_note": "Official I4Replication repository inspected. README lists data, R analysis code and preregistration; no package execution or data-file audit was performed."
+    }
+  ]
+}
