@@ -9,9 +9,9 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-[![Publications](https://img.shields.io/badge/Publications-61-4338ca)](#contents)
+[![Publications](https://img.shields.io/badge/Publications-62-4338ca)](#contents)
 [![Resources](https://img.shields.io/badge/Resources-11-0f766e)](#resources)
-[![Updated](https://img.shields.io/badge/Updated-2026--12--03-475569)](#updates)
+[![Updated](https://img.shields.io/badge/Updated-2026--12--04-475569)](#updates)
 [![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-16a34a)](#contributing)
 
 </div>
@@ -30,14 +30,14 @@ This repository brings together research on AI adoption, scientific productivity
 <a id="updates"></a>
 ## Updates
 
-- **2026-12-03** — **61 publications** and **11 resource entries**.
+- **2026-12-04** — **62 publications** and **11 resource entries**.
 
 <a id="contents"></a>
 ## Contents
 
 | Research area | Publications |
 | --- | ---: |
-| [AI adoption and research practice](#adoption) | 13 |
+| [AI adoption and research practice](#adoption) | 14 |
 | [Productivity, collaboration and organization](#productivity) | 11 |
 | [Knowledge exploration and scientific diversity](#knowledge) | 11 |
 | [Access, inequality and language](#inequality) | 7 |
@@ -79,6 +79,7 @@ Who uses AI, for which research tasks, and how its use varies across fields and 
 | <a id="p-how-heavily-are-phd-students-offloading-their-sc-6a11aa"></a>[How Heavily Are PhD Students Offloading Their Scientific Writing to AI? Evidence from US STEM PhD Dissertations](https://www.nber.org/papers/w35859) | NBER Working Paper 35859 · 2026<br>Preprint / working paper | Links detected AI-writing signals in US STEM dissertations to graduate characteristics and subsequent careers, with observational rather than causal evidence. |
 | <a id="p-science-at-the-frontier-how-scientists-use-chatg-9cd786"></a>[Science at the Frontier: How Scientists Use ChatGPT](https://openai.com/index/science-at-the-frontier/) | OpenAI research report · 2026<br>Report | Studies scientists’ ChatGPT use across research tasks and reports their perceived time savings and expectations for discovery. |
 | <a id="p-the-diffusion-of-artificial-intelligence-methods-55a11a"></a>[The diffusion of artificial intelligence methods in scientific research: growth pattern, disciplinary variation, and task alignment](https://doi.org/10.1016/j.joi.2026.101858) | Journal of Informetrics · 2026 | Connects the diffusion of AI methods across disciplines with the research tasks in which those methods are used. |
+| <a id="p-what-ai-editing-changes-in-scientific-abstracts-002690"></a>[What AI editing changes in scientific abstracts, and what remains when the AI is asked to sound human](https://doi.org/10.1186/s41073-026-00269-0)<br>[Data](https://doi.org/10.5281/zenodo.21651882) | Research Integrity and Peer Review · 2026 | Compares controlled Claude edits of 1,501 dental abstracts with the originals, finding persistent phrase and readability changes even under human-like writing instructions; not a validated detector for individual manuscripts. |
 
 [Back to contents](#contents)
 
@@ -114,11 +115,11 @@ How AI shapes research ideas, topic choice, knowledge combinations and the range
 | <a id="p-ai-language-tools-risk-scientific-diversity-and-89ba4a"></a>[AI language tools risk scientific diversity and innovation](https://www.nature.com/articles/s41562-023-01652-3) | Nature Human Behaviour · 2023<br>Perspective | Discusses the tension between reducing language barriers and preserving the diversity of scientific ideas and expression. |
 | <a id="p-a-quest-for-ai-knowledge-51b2ee"></a>[A Quest for AI Knowledge](https://www.nber.org/papers/w33566) | NBER Working Paper 33566 · 2025<br>Preprint / working paper | Models how AI capabilities and evaluation incentives can shift researchers between consolidating established knowledge and pursuing novel questions. |
 | <a id="p-can-llms-generate-novel-research-ideas-a-large-s-6d2e99"></a>[Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers](https://proceedings.iclr.cc/paper_files/paper/2025/hash/ea94957d81b1c1caf87ef5319fa6b467-Abstract-Conference.html) | ICLR · 2025 | Compares LLM-generated and researcher-written ideas under blinded expert review, finding a novelty advantage for generated ideas alongside feasibility and diversity limitations. |
-| <a id="p-the-ideation-execution-gap-execution-outcomes-of-36204e"></a>[The Ideation-Execution Gap: Execution Outcomes of LLM-Generated versus Human Research Ideas](https://arxiv.org/abs/2506.20803) | arXiv · 2025<br>Preprint / working paper | Follows researchers implementing human- and LLM-generated ideas and finds that the initial novelty advantage of generated ideas weakens after execution. |
 | <a id="p-ai-assisted-writing-and-the-reorganization-of-sc-156182"></a>[AI-assisted writing and the reorganization of scientific knowledge](https://arxiv.org/abs/2604.14126) | arXiv · 2026<br>Preprint / working paper | Relates AI-writing intensity to citation-based disruption and knowledge recombination, finding that the two need not move together. |
 | <a id="p-artificial-intelligence-tools-expand-scientists-e4fd4f"></a>[Artificial intelligence tools expand scientists’ impact but contract science’s focus](https://www.nature.com/articles/s41586-025-09922-y) | Nature · 2026 | Connects AI adoption to individual scientific impact while documenting a narrower collective range of research topics. |
 | <a id="p-citing-less-critically-llms-reshape-the-rhetoric-7080c2"></a>[Citing Less Critically: LLMs Reshape the Rhetoric and Reach of Scientific Citation](https://aclanthology.org/2026.emnlp-main.725/) | EMNLP · 2026 | Compares human and model-generated citation contexts, finding differences in critical stance, cited-paper visibility and author-network distance. |
 | <a id="p-how-ai-impacts-the-quest-for-knowledge-evidence-8f67fe"></a>[How AI Impacts the Quest for Knowledge: Evidence from AlphaFold2](https://www.nber.org/papers/w36045) | NBER Working Paper 36045 · 2026<br>Preprint / working paper | Studies how AlphaFold2 prediction confidence relates to experiments that extend the protein-structure frontier versus deepen existing knowledge. |
+| <a id="p-the-ideation-execution-gap-execution-outcomes-of-36204e"></a>[The Ideation-Execution Gap: Execution Outcomes of LLM-Generated versus Human Research Ideas](https://proceedings.iclr.cc/paper_files/paper/2026/hash/78d84ad7c99601a422301e4bdc4274ce-Abstract-Conference.html) | ICLR · 2026 | Randomly assigns research ideas to 43 expert researchers for implementation and blind evaluation, finding that the initial advantage of LLM-generated ideas diminishes after execution. |
 | <a id="p-the-rise-of-large-language-models-and-the-direct-4c9df0"></a>[The rise of large language models and the direction and impact of US federal research funding](https://doi.org/10.1073/pnas.2601439123) | PNAS · 2026 | Links AI-writing signals in NSF and NIH proposals to similarity with prior awards, funding success and later scientific output. |
 | <a id="p-use-ai-to-heterogenize-science-330b54"></a>[Use AI to heterogenize science](https://www.nature.com/articles/s41562-026-02618-x) | Nature Human Behaviour · 2026<br>Perspective | Argues for using AI to broaden scientific variation and inquiry rather than reinforce familiar formulations and evaluation incentives. |
 

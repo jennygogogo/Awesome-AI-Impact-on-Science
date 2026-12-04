@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "scope": "The collection covers empirical studies, theoretical work and reports on AI’s effects on scientific practice, knowledge production and research institutions, with selected background on research automation and metascience. Published versions are preferred when available.",
   "counting": "Each study has one publication record per repository; reading-guide links and resource entries do not add to the publication count.",
   "source_catalogue": {
@@ -1638,24 +1638,25 @@
     },
     {
       "title": "The Ideation-Execution Gap: Execution Outcomes of LLM-Generated versus Human Research Ideas",
-      "year": 2025,
-      "venue": "arXiv",
-      "publication_type": "preprint",
-      "url": "https://arxiv.org/abs/2506.20803",
+      "year": 2026,
+      "venue": "ICLR",
+      "publication_type": "conference",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/78d84ad7c99601a422301e4bdc4274ce-Abstract-Conference.html",
       "doi": null,
       "arxiv_id": "2506.20803",
       "category": "capabilities",
       "subcategory": "ideas",
-      "summary_en": "Follows researchers implementing human- and LLM-generated ideas and finds that the initial novelty advantage of generated ideas weakens after execution.",
-      "summary_zh": "跟踪研究者实际实施人类和模型提出的想法，发现模型想法在构思阶段的新颖性优势在执行后减弱。",
+      "summary_en": "Randomly assigns research ideas to 43 expert researchers for implementation and blind evaluation, finding that the initial advantage of LLM-generated ideas diminishes after execution.",
+      "summary_zh": "将人类与 LLM 提出的研究想法随机分配给 43 名专家实施，再经盲评发现模型想法在构思阶段的优势在执行后减弱。",
       "source_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/78d84ad7c99601a422301e4bdc4274ce-Abstract-Conference.html",
         "https://arxiv.org/abs/2506.20803"
       ],
-      "verification_note": "Verified on 2026-12-02 against primary-source abstract and publication metadata. arXiv abstract and metadata checked; no subsequent formal publication was established in this search.",
+      "verification_note": "Official ICLR 2026 proceedings and author/title match confirmed on 2026-12-04; 2025 arXiv:2506.20803 retained as earlier version. Conference abstract reports randomized assignment of 43 expert researchers and blinded evaluations.",
       "code_url": null,
       "data_url": null,
       "id": "p-the-ideation-execution-gap-execution-outcomes-of-36204e",
-      "verified_on": "2026-12-02",
+      "verified_on": "2026-12-04",
       "tags": [
         "capabilities",
         "ideas",
@@ -1689,6 +1690,36 @@
         "publishing"
       ],
       "section": "publishing"
+    },
+    {
+      "id": "p-what-ai-editing-changes-in-scientific-abstracts-002690",
+      "title": "What AI editing changes in scientific abstracts, and what remains when the AI is asked to sound human",
+      "year": 2026,
+      "venue": "Research Integrity and Peer Review",
+      "publication_type": "journal",
+      "publication_status": "article-in-press",
+      "url": "https://doi.org/10.1186/s41073-026-00269-0",
+      "doi": "10.1186/s41073-026-00269-0",
+      "arxiv_id": null,
+      "category": "impact",
+      "subcategory": "adoption",
+      "summary_en": "Compares controlled Claude edits of 1,501 dental abstracts with the originals, finding persistent phrase and readability changes even under human-like writing instructions; not a validated detector for individual manuscripts.",
+      "summary_zh": "对 1,501 篇牙科摘要进行 Claude 控制改写，发现模仿人类写作的指令仅部分消除措辞与可读性变化；不能据此判定单篇论文是否使用 AI。",
+      "source_urls": [
+        "https://link.springer.com/article/10.1186/s41073-026-00269-0",
+        "https://link.springer.com/content/pdf/10.1186/s41073-026-00269-0_reference.pdf"
+      ],
+      "verification_note": "Publisher's peer-reviewed full Article in Press published 17 November 2026, permanent DOI; final edited version pending. Methods, results and limitations checked. Paired rewrites of 1,501 abstracts from six dental journals, held-out phrase validation; one model and one specialty, no individual-paper detector validation. Data link reported by authors, not independently downloaded.",
+      "code_url": null,
+      "data_url": "https://doi.org/10.5281/zenodo.21651882",
+      "verified_on": "2026-12-04",
+      "tags": [
+        "impact",
+        "adoption",
+        "writing",
+        "measurement"
+      ],
+      "section": "adoption"
     }
   ]
 }

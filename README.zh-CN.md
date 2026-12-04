@@ -9,9 +9,9 @@
 
 [English](README.md) · **简体中文**
 
-[![Publications](https://img.shields.io/badge/Publications-61-4338ca)](#contents)
+[![Publications](https://img.shields.io/badge/Publications-62-4338ca)](#contents)
 [![Resources](https://img.shields.io/badge/Resources-11-0f766e)](#resources)
-[![Updated](https://img.shields.io/badge/Updated-2026--12--03-475569)](#updates)
+[![Updated](https://img.shields.io/badge/Updated-2026--12--04-475569)](#updates)
 [![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-16a34a)](#contributing)
 
 </div>
@@ -30,14 +30,14 @@ AI 正逐步进入文献检索、论文写作、选题和实验等科研环节�
 <a id="updates"></a>
 ## 更新
 
-- **2026-12-03** — 收录 **61 篇文献**及 **11 个资源入口**。
+- **2026-12-04** — 收录 **62 篇文献**及 **11 个资源入口**。
 
 <a id="contents"></a>
 ## 目录
 
 | 主题 | 文献数 |
 | --- | ---: |
-| [AI 采用与科研实践](#adoption) | 13 |
+| [AI 采用与科研实践](#adoption) | 14 |
 | [科研生产力、协作与组织](#productivity) | 11 |
 | [知识探索与科学多样性](#knowledge) | 11 |
 | [资源获取、不平等与语言差异](#inequality) | 7 |
@@ -79,6 +79,7 @@ AI 正逐步进入文献检索、论文写作、选题和实验等科研环节�
 | <a id="p-how-heavily-are-phd-students-offloading-their-sc-6a11aa"></a>[How Heavily Are PhD Students Offloading Their Scientific Writing to AI? Evidence from US STEM PhD Dissertations](https://www.nber.org/papers/w35859) | NBER Working Paper 35859 · 2026<br>预印本 / 工作论文 | 将美国 STEM 博士论文中的 AI 写作信号与毕业生特征和职业去向关联起来；结果属于观察性证据。 |
 | <a id="p-science-at-the-frontier-how-scientists-use-chatg-9cd786"></a>[Science at the Frontier: How Scientists Use ChatGPT](https://openai.com/index/science-at-the-frontier/) | OpenAI research report · 2026<br>报告 | 分析科学家在各类科研任务中使用 ChatGPT 的方式，以及他们自报的时间节省和对科学发现的预期。 |
 | <a id="p-the-diffusion-of-artificial-intelligence-methods-55a11a"></a>[The diffusion of artificial intelligence methods in scientific research: growth pattern, disciplinary variation, and task alignment](https://doi.org/10.1016/j.joi.2026.101858) | Journal of Informetrics · 2026 | 将 AI 方法在各学科的扩散与具体科研任务联系起来，比较不同方法的使用位置。 |
+| <a id="p-what-ai-editing-changes-in-scientific-abstracts-002690"></a>[What AI editing changes in scientific abstracts, and what remains when the AI is asked to sound human](https://doi.org/10.1186/s41073-026-00269-0)<br>[数据](https://doi.org/10.5281/zenodo.21651882) | Research Integrity and Peer Review · 2026 | 对 1,501 篇牙科摘要进行 Claude 控制改写，发现模仿人类写作的指令仅部分消除措辞与可读性变化；不能据此判定单篇论文是否使用 AI。 |
 
 [返回目录](#contents)
 
@@ -114,11 +115,11 @@ AI 如何影响研究构思、选题方向、知识组合与科学探索的多�
 | <a id="p-ai-language-tools-risk-scientific-diversity-and-89ba4a"></a>[AI language tools risk scientific diversity and innovation](https://www.nature.com/articles/s41562-023-01652-3) | Nature Human Behaviour · 2023<br>观点 | 讨论降低语言障碍与保留科学思想、表达方式多样性之间的张力。 |
 | <a id="p-a-quest-for-ai-knowledge-51b2ee"></a>[A Quest for AI Knowledge](https://www.nber.org/papers/w33566) | NBER Working Paper 33566 · 2025<br>预印本 / 工作论文 | 通过理论模型分析 AI 能力与评价激励如何改变研究者在巩固既有知识和探索新问题之间的选择。 |
 | <a id="p-can-llms-generate-novel-research-ideas-a-large-s-6d2e99"></a>[Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers](https://proceedings.iclr.cc/paper_files/paper/2025/hash/ea94957d81b1c1caf87ef5319fa6b467-Abstract-Conference.html) | ICLR · 2025 | 通过专家盲评比较模型与研究者提出的想法，发现模型想法在新颖性评分上有优势，也存在可行性和多样性方面的限制。 |
-| <a id="p-the-ideation-execution-gap-execution-outcomes-of-36204e"></a>[The Ideation-Execution Gap: Execution Outcomes of LLM-Generated versus Human Research Ideas](https://arxiv.org/abs/2506.20803) | arXiv · 2025<br>预印本 / 工作论文 | 跟踪研究者实际实施人类和模型提出的想法，发现模型想法在构思阶段的新颖性优势在执行后减弱。 |
 | <a id="p-ai-assisted-writing-and-the-reorganization-of-sc-156182"></a>[AI-assisted writing and the reorganization of scientific knowledge](https://arxiv.org/abs/2604.14126) | arXiv · 2026<br>预印本 / 工作论文 | 分析 AI 写作强度与引文颠覆性、知识重组的关联，发现二者并不必然同步变化。 |
 | <a id="p-artificial-intelligence-tools-expand-scientists-e4fd4f"></a>[Artificial intelligence tools expand scientists’ impact but contract science’s focus](https://www.nature.com/articles/s41586-025-09922-y) | Nature · 2026 | 将 AI 采用与研究者个人影响力联系起来，同时观察到科学整体的议题覆盖范围收窄。 |
 | <a id="p-citing-less-critically-llms-reshape-the-rhetoric-7080c2"></a>[Citing Less Critically: LLMs Reshape the Rhetoric and Reach of Scientific Citation](https://aclanthology.org/2026.emnlp-main.725/) | EMNLP · 2026 | 比较人类与模型生成的引文语境，考察批判性、被引论文知名度及作者关系距离的差异。 |
 | <a id="p-how-ai-impacts-the-quest-for-knowledge-evidence-8f67fe"></a>[How AI Impacts the Quest for Knowledge: Evidence from AlphaFold2](https://www.nber.org/papers/w36045) | NBER Working Paper 36045 · 2026<br>预印本 / 工作论文 | 考察 AlphaFold2 预测置信度与两类实验的关系：拓展蛋白质结构知识边界，或深化已有知识。 |
+| <a id="p-the-ideation-execution-gap-execution-outcomes-of-36204e"></a>[The Ideation-Execution Gap: Execution Outcomes of LLM-Generated versus Human Research Ideas](https://proceedings.iclr.cc/paper_files/paper/2026/hash/78d84ad7c99601a422301e4bdc4274ce-Abstract-Conference.html) | ICLR · 2026 | 将人类与 LLM 提出的研究想法随机分配给 43 名专家实施，再经盲评发现模型想法在构思阶段的优势在执行后减弱。 |
 | <a id="p-the-rise-of-large-language-models-and-the-direct-4c9df0"></a>[The rise of large language models and the direction and impact of US federal research funding](https://doi.org/10.1073/pnas.2601439123) | PNAS · 2026 | 将 NSF、NIH 申请中的 AI 写作信号与既有资助项目相似度、获资助概率及后续产出联系起来。 |
 | <a id="p-use-ai-to-heterogenize-science-330b54"></a>[Use AI to heterogenize science](https://www.nature.com/articles/s41562-026-02618-x) | Nature Human Behaviour · 2026<br>观点 | 主张让 AI 帮助拓宽科学探索的差异性，而非进一步强化惯常表达与评价激励。 |
 
