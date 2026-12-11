@@ -9,9 +9,9 @@
 
 [English](README.md) · **简体中文**
 
-[![Publications](https://img.shields.io/badge/Publications-62-4338ca)](#contents)
+[![Publications](https://img.shields.io/badge/Publications-63-4338ca)](#contents)
 [![Resources](https://img.shields.io/badge/Resources-11-0f766e)](#resources)
-[![Updated](https://img.shields.io/badge/Updated-2026--12--04-475569)](#updates)
+[![Updated](https://img.shields.io/badge/Updated-2026--12--11-475569)](#updates)
 [![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-16a34a)](#contributing)
 
 </div>
@@ -30,7 +30,7 @@ AI 正逐步进入文献检索、论文写作、选题和实验等科研环节�
 <a id="updates"></a>
 ## 更新
 
-- **2026-12-04** — 收录 **62 篇文献**及 **11 个资源入口**。
+- **2026-12-11** — 收录 **63 篇文献**及 **11 个资源入口**。
 
 <a id="contents"></a>
 ## 目录
@@ -39,7 +39,7 @@ AI 正逐步进入文献检索、论文写作、选题和实验等科研环节�
 | --- | ---: |
 | [AI 采用与科研实践](#adoption) | 14 |
 | [科研生产力、协作与组织](#productivity) | 11 |
-| [知识探索与科学多样性](#knowledge) | 11 |
+| [知识探索与科学多样性](#knowledge) | 12 |
 | [资源获取、不平等与语言差异](#inequality) | 7 |
 | [学术出版、同行评审与激励](#publishing) | 6 |
 | [科研诚信与学术记录](#integrity) | 5 |
@@ -119,6 +119,7 @@ AI 如何影响研究构思、选题方向、知识组合与科学探索的多�
 | <a id="p-artificial-intelligence-tools-expand-scientists-e4fd4f"></a>[Artificial intelligence tools expand scientists’ impact but contract science’s focus](https://www.nature.com/articles/s41586-025-09922-y) | Nature · 2026 | 将 AI 采用与研究者个人影响力联系起来，同时观察到科学整体的议题覆盖范围收窄。 |
 | <a id="p-citing-less-critically-llms-reshape-the-rhetoric-7080c2"></a>[Citing Less Critically: LLMs Reshape the Rhetoric and Reach of Scientific Citation](https://aclanthology.org/2026.emnlp-main.725/) | EMNLP · 2026 | 比较人类与模型生成的引文语境，考察批判性、被引论文知名度及作者关系距离的差异。 |
 | <a id="p-how-ai-impacts-the-quest-for-knowledge-evidence-8f67fe"></a>[How AI Impacts the Quest for Knowledge: Evidence from AlphaFold2](https://www.nber.org/papers/w36045) | NBER Working Paper 36045 · 2026<br>预印本 / 工作论文 | 考察 AlphaFold2 预测置信度与两类实验的关系：拓展蛋白质结构知识边界，或深化已有知识。 |
+| <a id="p-llm-assisted-writing-deserves-empirical-evaluation"></a>[LLM-assisted writing deserves empirical evaluation](https://www.nature.com/articles/s41746-026-03556-8) | npj Digital Medicine · 2026<br>观点 | 利用 SciBERT 分类器分析 69,209 篇健康信息学论文中 AI 写作信号与主题集中度、参考文献多样性及作者分布的关联；结果不代表因果效应。 |
 | <a id="p-the-ideation-execution-gap-execution-outcomes-of-36204e"></a>[The Ideation-Execution Gap: Execution Outcomes of LLM-Generated versus Human Research Ideas](https://proceedings.iclr.cc/paper_files/paper/2026/hash/78d84ad7c99601a422301e4bdc4274ce-Abstract-Conference.html) | ICLR · 2026 | 将人类与 LLM 提出的研究想法随机分配给 43 名专家实施，再经盲评发现模型想法在构思阶段的优势在执行后减弱。 |
 | <a id="p-the-rise-of-large-language-models-and-the-direct-4c9df0"></a>[The rise of large language models and the direction and impact of US federal research funding](https://doi.org/10.1073/pnas.2601439123) | PNAS · 2026 | 将 NSF、NIH 申请中的 AI 写作信号与既有资助项目相似度、获资助概率及后续产出联系起来。 |
 | <a id="p-use-ai-to-heterogenize-science-330b54"></a>[Use AI to heterogenize science](https://www.nature.com/articles/s41562-026-02618-x) | Nature Human Behaviour · 2026<br>观点 | 主张让 AI 帮助拓宽科学探索的差异性，而非进一步强化惯常表达与评价激励。 |

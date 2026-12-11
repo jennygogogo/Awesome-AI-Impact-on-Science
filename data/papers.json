@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-11",
   "scope": "The collection covers empirical studies, theoretical work and reports on AI’s effects on scientific practice, knowledge production and research institutions, with selected background on research automation and metascience. Published versions are preferred when available.",
   "counting": "Each study has one publication record per repository; reading-guide links and resource entries do not add to the publication count.",
   "source_catalogue": {
@@ -1720,6 +1720,34 @@
         "measurement"
       ],
       "section": "adoption"
+    },
+    {
+      "title": "LLM-assisted writing deserves empirical evaluation",
+      "venue": "npj Digital Medicine",
+      "doi": "10.1038/s41746-026-03556-8",
+      "url": "https://www.nature.com/articles/s41746-026-03556-8",
+      "arxiv_id": "2608.22124",
+      "publication_type": "perspective",
+      "category": "impact",
+      "subcategory": "knowledge",
+      "id": "p-llm-assisted-writing-deserves-empirical-evaluation",
+      "summary_en": "Uses a SciBERT classifier to relate LLM-writing signals in 69,209 health-informatics papers to topic concentration, reference diversity and authorship; the comparisons are observational.",
+      "summary_zh": "利用 SciBERT 分类器分析 69,209 篇健康信息学论文中 AI 写作信号与主题集中度、参考文献多样性及作者分布的关联；结果不代表因果效应。",
+      "source_urls": [
+        "https://www.nature.com/articles/s41746-026-03556-8",
+        "https://arxiv.org/abs/2608.22124",
+        "https://github.com/bionlplab/llm-assisted-writing-methods"
+      ],
+      "verification_note": "Version of record 2026-12-08; publisher labels Comment, represented as perspective. Official methods documentation checked: classifier trained on 2,500 original/GPT-4.1 rewrite pairs, threshold-tuning precision 0.981 and recall 0.441, historical negative controls; undetected use is possible, and actual use lacks independent ground truth. Methods repository contains documentation, not necessarily runnable analysis code.",
+      "code_url": null,
+      "data_url": null,
+      "year": 2026,
+      "verified_on": "2026-12-11",
+      "tags": [
+        "impact",
+        "knowledge"
+      ],
+      "section": "knowledge"
     }
   ]
 }
